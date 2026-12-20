@@ -31,7 +31,7 @@ public class App {
     // Main application
     public static void main(String[] args) {
 
-        System.out.println("Student Calculator Application");
+        System.out.println("Student Calculator Application - CI Test");
 
         System.out.println("Addition: " + add(10, 40));
         System.out.println("Subtraction: " + subtract(20, 10));
