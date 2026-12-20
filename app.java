@@ -33,7 +33,7 @@ public class App {
 
         System.out.println("Student Calculator Application");
 
-        System.out.println("Addition: " + add(10, 20));
+        System.out.println("Addition: " + add(10, 40));
         System.out.println("Subtraction: " + subtract(20, 10));
         System.out.println("Multiplication: " + multiply(5, 4));
 
