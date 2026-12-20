@@ -12,20 +12,21 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Checking Java application'
-                bat 'javac App.java'
+                sh 'javac App.java'
             }
         }
 
         stage('Test') {
             steps {
                 echo 'Executing automated tests'
-                bat 'java App test'
+                sh 'java App test'
             }
         }
 
         stage('Run Application') {
             steps {
-                bat 'java App'
+                echo 'Running Java application'
+                sh 'java App'
             }
         }
     }
@@ -40,4 +41,3 @@ pipeline {
         }
     }
 }
-
